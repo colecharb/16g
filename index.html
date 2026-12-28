@@ -39,14 +39,7 @@
         />
         <link
             rel="preload"
-            href="/fonts/AtkinsonHyperlegibleMono.woff2"
-            as="font"
-            type="font/woff2"
-            crossorigin
-        />
-        <link
-            rel="preload"
-            href="/fonts/AtkinsonHyperlegibleNext.woff2"
+            href="/fonts/Telltale.woff2"
             as="font"
             type="font/woff2"
             crossorigin
@@ -61,34 +54,34 @@
                  doesn't change as they collapse on scroll, and it covers the
                  page behind Safari's see-through toolbar. -->
             <!-- --mark-size is as big as the window allows "16g" to be: at
-                 most the page's width (54.5cqw sets it edge to edge, 1.821em
-                 wide in Mono with tight tracking), and short enough to leave
-                 26rem of the screen for the rest of the hero. -->
+                 most the page's width (59.2cqw sets it edge to edge, 1.674em
+                 wide at the heaviest weight with tight tracking), and short
+                 enough to leave 26rem of the screen for the rest of the hero. -->
             <header
                 class="flex min-h-lvh flex-col justify-center py-14"
-                style="--mark-size: min(54.5cqw, max(6rem, 100svh - 26rem))"
+                style="--mark-size: min(59.2cqw, max(6rem, 100svh - 26rem))"
             >
                 <div
-                    class="font-mono font-bold tracking-tight leading-none mb-6"
+                    class="font-bold tracking-tight leading-none mb-6"
                     style="font-size: var(--mark-size)"
                 >
-                    <!-- The font's full range: 500 ± 300 is 200 to 800. -->
+                    <!-- The font's full range: 600 ± 300 is 300 to 900. -->
                     <variable-text animation="pulse" style="--pulse-range: 300">16g</variable-text>
                 </div>
-                <!-- The name keeps its size from the 28rem column (it's 12em
-                     wide in Mono small caps), shrinking only to fit when
+                <!-- The name keeps its size from the 28rem column (it's 11.4em
+                     wide in small caps), shrinking only to fit when
                      "16g" is narrower, and is letter-spaced out to the width
                      of "16g". The last letter's spacing hangs past the edge,
                      so 24 gaps share the extra width. -->
-                <h1 class="mb-6 font-mono">
+                <h1 class="mb-6">
                     <span
                         class="block whitespace-nowrap font-semibold leading-none"
                         style="
-                            --name-size: min(2.324rem, 8.3cqw, var(--mark-size) * 1.821 / 12.008);
+                            --name-size: min(2.449rem, 8.7cqw, var(--mark-size) * 1.674 / 11.433);
                             font-size: var(--name-size);
                             font-variant-caps: small-caps;
                             letter-spacing: calc(
-                                (var(--mark-size) * 1.821 - var(--name-size) * 12.008) / 24
+                                (var(--mark-size) * 1.674 - var(--name-size) * 11.433) / 24
                             );
                         "
                     >
@@ -154,16 +147,16 @@
                             </picture>
                         </a>
                         <div class="min-w-0">
-                            <p class="font-mono font-semibold text-muted flex items-center gap-2">
+                            <p class="font-semibold text-muted flex items-center gap-2">
                                 <span class="accent-dot" aria-hidden="true"></span>
                                 Our app · iOS &amp; Android
                             </p>
                             <h3
-                                class="mt-2 text-6xl font-black leading-none tracking-[-0.03em] sm:text-7xl"
+                                class="mt-2 text-6xl font-black leading-none tracking-[-0.01em] sm:text-7xl"
                             >
                                 <variable-text repel>dial</variable-text>
                             </h3>
-                            <p class="mt-3 font-mono text-xl text-muted sm:text-2xl">
+                            <p class="mt-3 text-xl text-muted sm:text-2xl">
                                 <variable-text repel>How others brew the same bag</variable-text>
                             </p>
                             <p class="mt-6 max-w-[40rem] leading-relaxed text-pretty">
@@ -257,7 +250,7 @@
                             </div>
                         </a>
                         <div class="min-w-0">
-                            <p class="font-mono font-semibold text-muted flex items-center gap-2">
+                            <p class="font-semibold text-muted flex items-center gap-2">
                                 <span class="accent-dot" aria-hidden="true"></span>
                                 Client app · iOS
                             </p>
@@ -266,7 +259,7 @@
                             >
                                 <variable-text repel>EvenKeel</variable-text>
                             </h3>
-                            <p class="mt-3 font-mono text-xl text-muted sm:text-2xl">
+                            <p class="mt-3 text-xl text-muted sm:text-2xl">
                                 <variable-text repel>Custom insoles, ordered from your phone</variable-text>
                             </p>
                             <p class="mt-6 max-w-[40rem] leading-relaxed text-pretty">
@@ -321,6 +314,69 @@
                     </article>
                 </section>
 
+                <!-- Typefaces ----------------------------------------------->
+                <section aria-labelledby="type-heading" class="mt-10 sm:mt-14">
+                    <h2
+                        id="type-heading"
+                        class="label text-muted text-lg border-b border-line pb-2"
+                    >
+                        Typefaces
+                    </h2>
+
+                    <article
+                        id="telltale"
+                        style="--accent: #ff5b35"
+                        class="grid gap-6 py-10 sm:grid-cols-[9rem_1fr] sm:gap-10 sm:py-14"
+                    >
+                        <a
+                            href="/telltale/"
+                            tabindex="-1"
+                            aria-hidden="true"
+                            class="lift block w-fit"
+                        >
+                            <div class="app-tile tilt squircle w-24 sm:w-36">
+                                <img
+                                    src="/work/telltale.svg"
+                                    alt="Capital I, lowercase l and 1 set in Telltale"
+                                    width="500"
+                                    height="500"
+                                    loading="lazy"
+                                    decoding="async"
+                                    class="block h-auto w-full"
+                                />
+                            </div>
+                        </a>
+                        <div class="min-w-0">
+                            <p class="font-semibold text-muted flex items-center gap-2">
+                                <span class="accent-dot" aria-hidden="true"></span>
+                                Our typeface · in progress
+                            </p>
+                            <h3
+                                class="mt-2 text-4xl font-bold leading-none tracking-tight sm:text-5xl"
+                            >
+                                <variable-text repel>Telltale</variable-text>
+                            </h3>
+                            <p class="mt-3 text-xl text-muted sm:text-2xl">
+                                <variable-text repel>Lookalike letters, told apart</variable-text>
+                            </p>
+                            <p class="mt-6 max-w-[40rem] leading-relaxed text-pretty">
+                                A variable sans serif with a setting for how
+                                clearly its lookalike letters differ. Its
+                                proportions come from Garamond, and its care
+                                over pairs like I and l from Atkinson
+                                Hyperlegible.
+                            </p>
+                            <div class="mt-5 flex flex-wrap gap-3">
+                                <a
+                                    class="project-link project-link--primary"
+                                    href="/telltale/"
+                                    >Try Telltale</a
+                                >
+                            </div>
+                        </div>
+                    </article>
+                </section>
+
                 <!-- Websites ------------------------------------------------>
                 <section aria-labelledby="web-heading" class="mt-10 sm:mt-14">
                     <h2
@@ -355,7 +411,7 @@
                                 />
                             </a>
                             <p
-                                class="font-mono font-semibold text-muted mt-5 flex items-center gap-2"
+                                class="font-semibold text-muted mt-5 flex items-center gap-2"
                             >
                                 <span class="accent-dot" aria-hidden="true"></span>
                                 Design &amp; build
@@ -405,7 +461,7 @@
                                 />
                             </a>
                             <p
-                                class="font-mono font-semibold text-muted mt-5 flex items-center gap-2"
+                                class="font-semibold text-muted mt-5 flex items-center gap-2"
                             >
                                 <span class="accent-dot" aria-hidden="true"></span>
                                 Brew guide &amp; navigation
@@ -465,7 +521,7 @@
                                 />
                             </a>
                             <p
-                                class="font-mono font-semibold text-muted mt-5 flex items-center gap-2"
+                                class="font-semibold text-muted mt-5 flex items-center gap-2"
                             >
                                 <span class="accent-dot" aria-hidden="true"></span>
                                 Design &amp; build
