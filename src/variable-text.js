@@ -33,6 +33,7 @@ class VariableText extends HTMLElement {
                 const letter = document.createElement("span");
                 letter.className = "vt-letter";
                 letter.textContent = char;
+                letter.dataset.char = char;
                 letter.style.setProperty("--wght", weight);
                 letter.style.setProperty("--rand", Math.random().toFixed(3));
                 letter.style.setProperty("--rand-pace", Math.random().toFixed(3));
@@ -70,8 +71,8 @@ const TOUCH_REACH = 2; // RADIUS multiplier
 // where it's headed. Letters dodge quickly and drift back slowly.
 const AWAY_MS = 50;
 const BACK_MS = 150;
-const WGHT_MIN = 200; // the font's weight range
-const WGHT_MAX = 800;
+const WGHT_MIN = 300; // the font's weight range
+const WGHT_MAX = 900;
 
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
