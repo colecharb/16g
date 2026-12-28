@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Made by telltale/page.py in the type repo. Change it there. -->
+<title>Telltale · Sixteen Grams</title>
+<meta name="description" content="A variable sans serif with a setting for how clearly its lookalike letters differ. Try it in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://16g.ca/telltale/">
+<meta property="og:site_name" content="Sixteen Grams">
+<meta property="og:title" content="Telltale">
+<meta property="og:description" content="A variable sans serif with a setting for how clearly its lookalike letters differ. Try it in your browser.">
+<meta property="og:image" content="https://16g.ca/telltale-og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Il10O set in Telltale">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/Telltale.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:200 800;font-display:swap;src:url(/fonts/AtkinsonHyperlegibleNext.woff2) format("woff2")}
+@font-face{font-family:Telltale;font-weight:300 900;src:url(/fonts/Telltale.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#ff5b35,#34100a);--ink:light-dark(#1a0703,#ffd9cd);--low:light-dark(#fff,#1d0805);--ghost:light-dark(#ff5b35,#e0492a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--low);color:var(--ink);font:17px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.band>*{max-width:1240px;margin-inline:auto}
+.f{font-family:Telltale;font-variation-settings:"DIST" var(--d),"ROND" var(--r),"wght" var(--w),"slnt" calc(-1*var(--s));font-feature-settings:"zero" var(--z);font-synthesis:none}
+h1,h2{line-height:1.1;margin:0;font-weight:700}h1{font-size:32px;margin-bottom:8px}h2{font-size:26px;margin-bottom:8px}p{margin:0;max-width:65ch}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+</style></head><body style="--d:50;--r:25;--w:400;--s:0;--z:0">
+<style>
+#top{background:var(--bg);container-type:inline-size}#big{font-size:min(32cqi,396px);line-height:1;white-space:nowrap;margin-block:clamp(12px,3vw,36px)}
+#about{margin-top:12px}#home{margin-top:12px}#home a{color:inherit;text-underline-offset:2px}#dot{display:flex;gap:12px;align-items:center;min-height:44px;font-weight:700}#dot input{width:24px;height:24px;margin:0;accent-color:var(--ink)}
+.ctl{display:grid;grid-template-columns:auto minmax(0,1fr) 4ch;gap:14px;align-items:center;font-weight:700}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;background:linear-gradient(var(--ink),var(--ink)) center/100% 4px no-repeat;margin:0}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:var(--ink);border:0}
+input[type=range]::-moz-range-thumb{width:34px;height:34px;border-radius:50%;background:var(--ink);border:0}
+/* with room for it, the sliders stay beside the page while it scrolls */
+@media (min-width:960px){
+body{display:grid;grid-template-columns:clamp(340px,30vw,440px) minmax(0,1fr);align-items:start}
+#top{position:sticky;top:0;height:100vh;height:100dvh;overflow-y:auto;padding:28px}
+#top .ctl{gap:2px 14px}#top p{font-size:16px;line-height:1.45}#big{margin-block:16px 20px}
+main .band{padding-inline:clamp(28px,4vw,64px)}main #low{background:none}
+}
+</style>
+<section class="band" id="top"><h1>Telltale</h1><p>Telltale is a sans serif with a setting for how clearly its lookalike letters differ. Its proportions and pen-like contrast come from Garamond, and its care over pairs like I and l, or 0 and O, from Atkinson Hyperlegible. At one end it is quiet and classical. At the other, its letters give themselves away.</p>
+<div id="big" class="f">Il10O</div>
+<div class="ctl"><label for="dist">DIST</label><input type="range" id="dist" min="0" max="100" value="50"><output id="val" for="dist">50</output><label for="rond">ROND</label><input type="range" id="rond" min="0" max="100" value="25"><output id="rval" for="rond">25</output><label for="wght">Weight</label><input type="range" id="wght" min="300" max="900" value="400"><output id="wval" for="wght">400</output><label for="slnt">Slant</label><input type="range" id="slnt" min="0" max="10" step="0.5" value="0"><output id="sval" for="slnt">0</output></div>
+<label id="dot"><input type="checkbox" id="zero">Dot in 0</label>
+<p id="about">DIST makes lookalike letters tell themselves apart. ROND rounds the corners. Weight goes from light to black, and slant leans into the italic, whose own letter shapes appear half way.</p>
+<p id="home"><a href="/">Sixteen Grams</a></p>
+</section>
+<main>
+<style>
+#try{display:block;width:100%;margin-top:12px;border:0;border-bottom:4px solid var(--ink);background:none;color:inherit;font-size:64px;line-height:calc(1.15em + 4px);padding:8px 0;border-radius:0;resize:none;overflow:hidden;overflow-wrap:anywhere}
+#note{white-space:pre-line;margin-top:14px;max-width:none;font-family:Telltale,"Atkinson Hyperlegible",system-ui,sans-serif;font-size:22px;line-height:1.5;overflow-wrap:anywhere}
+</style>
+<section class="band"><h2><label for="try">Type your own test</label></h2>
+<div class="ctl"><label for="size">Size</label><input type="range" id="size" min="12" max="160" value="64"><output id="zval" for="size">64</output></div>
+<textarea id="try" class="f" rows="2" autocomplete="off" autocapitalize="none" spellcheck="false">Ill jumping quill 1001</textarea>
+<p id="note" class="f" aria-live="polite">Drawn so far:
+a b c d e f g h i j k l m n o p q r s t u v w x y z ª º ß à á â ã ä å æ ç è é ê ë ì í î ï ð ñ ò ó ô õ ö ø ù ú û ü ý þ ÿ ā ă ą ć ĉ ċ č ď đ ē ĕ ė ę ě ĝ ğ ġ ģ ĥ ħ ĩ ī ĭ į ı ĳ ĵ ķ ĺ ļ ľ ł ń ņ ň ŋ ō ŏ ő œ ŕ ŗ ř ś ŝ ş š ţ ť ŧ ũ ū ŭ ů ű ų ŵ ŷ ź ż ž ș ț ȷ ẁ ẃ ẅ ỳ A B C D E F G H I J K L M N O P Q R S T U V W X Y Z À Á Â Ã Ä Å Æ Ç È É Ê Ë Ì Í Î Ï Ð Ñ Ò Ó Ô Õ Ö Ø Ù Ú Û Ü Ý Þ Ā Ă Ą Ć Ĉ Ċ Č Ď Đ Ē Ĕ Ė Ę Ě Ĝ Ğ Ġ Ģ Ĥ Ħ Ĩ Ī Ĭ Į İ Ĳ Ĵ Ķ Ĺ Ļ Ľ Ł Ń Ņ Ň Ŋ Ō Ŏ Ő Œ Ŕ Ŗ Ř Ś Ŝ Ş Š Ţ Ť Ŧ Ũ Ū Ŭ Ů Ű Ų Ŵ Ŷ Ÿ Ź Ż Ž Ș Ț Ẁ Ẃ Ẅ ẞ Ỳ 0 1 2 3 4 5 6 7 8 9 ² ³ ¹ ! &quot; # $ % &amp; &#x27; ( ) * + , - . / : ; &lt; = &gt; ? @ [ \ ] ^ _ ` { | } ~ ¡ ¢ £ ¥ ¦ § © « ® ° ± ¶ · » ¼ ½ ¾ ¿ × ÷ – — ‘ ’ ‚ “ ” „ † ‡ • … ′ ″ ‹ › € ™ ← ↑ → ↓ −</p></section>
+<style>
+#g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,45%),1fr));gap:24px 16px;margin-top:20px}
+#g figure{margin:0;container-type:inline-size}#g div{position:relative;height:1.2em;font-size:min(210px,92cqi);line-height:1;text-align:center}
+#g span{position:absolute;inset:0}#g .was{color:var(--ghost);font-variation-settings:"DIST" 0,"ROND" var(--r),"wght" var(--w),"slnt" calc(-1*var(--s))}#g .now{mix-blend-mode:normal;color:transparent;-webkit-text-stroke:2px var(--ink)}
+figcaption{text-align:center}
+</style>
+<section class="band"><h2>What moves</h2><p>Solid is DIST 0. The outline follows the DIST slider.</p><div id="g"></div></section>
+<style>#low{background:var(--bg)}#r{display:grid;gap:10px;margin-top:16px}#r>div{display:grid;grid-template-columns:4ch minmax(0,1fr);gap:16px;align-items:baseline}#r .f{overflow-wrap:anywhere;line-height:1.35}</style>
+<section class="band" id="low"><h2>At reading sizes</h2><p>Look at colour and spacing.</p><div id="r"></div></section>
+</main>
+<script>
+{const $=i=>document.getElementById(i),chars="abcdefghijklmnopqrstuvwxyz\u00aa\u00ba\u00df\u00e0\u00e1\u00e2\u00e3\u00e4\u00e5\u00e6\u00e7\u00e8\u00e9\u00ea\u00eb\u00ec\u00ed\u00ee\u00ef\u00f0\u00f1\u00f2\u00f3\u00f4\u00f5\u00f6\u00f8\u00f9\u00fa\u00fb\u00fc\u00fd\u00fe\u00ff\u0101\u0103\u0105\u0107\u0109\u010b\u010d\u010f\u0111\u0113\u0115\u0117\u0119\u011b\u011d\u011f\u0121\u0123\u0125\u0127\u0129\u012b\u012d\u012f\u0131\u0133\u0135\u0137\u013a\u013c\u013e\u0142\u0144\u0146\u0148\u014b\u014d\u014f\u0151\u0153\u0155\u0157\u0159\u015b\u015d\u015f\u0161\u0163\u0165\u0167\u0169\u016b\u016d\u016f\u0171\u0173\u0175\u0177\u017a\u017c\u017e\u0219\u021b\u0237\u1e81\u1e83\u1e85\u1ef3ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c0\u00c1\u00c2\u00c3\u00c4\u00c5\u00c6\u00c7\u00c8\u00c9\u00ca\u00cb\u00cc\u00cd\u00ce\u00cf\u00d0\u00d1\u00d2\u00d3\u00d4\u00d5\u00d6\u00d8\u00d9\u00da\u00db\u00dc\u00dd\u00de\u0100\u0102\u0104\u0106\u0108\u010a\u010c\u010e\u0110\u0112\u0114\u0116\u0118\u011a\u011c\u011e\u0120\u0122\u0124\u0126\u0128\u012a\u012c\u012e\u0130\u0132\u0134\u0136\u0139\u013b\u013d\u0141\u0143\u0145\u0147\u014a\u014c\u014e\u0150\u0152\u0154\u0156\u0158\u015a\u015c\u015e\u0160\u0162\u0164\u0166\u0168\u016a\u016c\u016e\u0170\u0172\u0174\u0176\u0178\u0179\u017b\u017d\u0218\u021a\u1e80\u1e82\u1e84\u1e9e\u1ef20123456789\u00b2\u00b3\u00b9!\"#$%&'()*+,-./:;\u003c=>?@[\\]^_`{|}~\u00a1\u00a2\u00a3\u00a5\u00a6\u00a7\u00a9\u00ab\u00ae\u00b0\u00b1\u00b6\u00b7\u00bb\u00bc\u00bd\u00be\u00bf\u00d7\u00f7\u2013\u2014\u2018\u2019\u201a\u201c\u201d\u201e\u2020\u2021\u2022\u2026\u2032\u2033\u2039\u203a\u20ac\u2122\u2190\u2191\u2192\u2193\u2212",ok=new Set(chars+' \u00a0\u00ad\u2009\u202f\u2010\u2011'),list=[...chars].join(' ');
+$('g').innerHTML=[['I','bars'],['l','tail'],['1','flag and foot'],['d','small tail'],['q','small tail'],['j','bar'],['J','bar, and hook drops'],['G','bar'],['Q','tail sweeps'],['R','leg curves'],['K','leg curves'],['M','legs straighten'],['B','bowls differ more'],['8','rings differ more'],['O','grows into a circle'],['C','gets rounder'],['D','gets rounder']].map(([c,t])=>`<figure><div><span class="f was" aria-hidden="true">${c}</span><span class="f now">${c}</span></div><figcaption>${t}</figcaption></figure>`).join('');
+$('r').innerHTML=[14,18,24,36].map(s=>`<div><span>${s}</span><span class="f" style="font-size:${s}px">I will fill the quiet hall with jazz, a violin and a dozen big drums. Once the band is gone, I lock up at 10.45 and jog home by the river. Hidden in room 236, by Track 7 on 89 York Avenue, below a dim yellow bulb, are the old maps kept by six wizards.</span></div>`).join('');
+$('dist').addEventListener('input',e=>{document.body.style.setProperty('--d',e.target.value);$('val').textContent=e.target.value});
+$('rond').addEventListener('input',e=>{document.body.style.setProperty('--r',e.target.value);$('rval').textContent=e.target.value});
+$('wght').addEventListener('input',e=>{document.body.style.setProperty('--w',e.target.value);$('wval').textContent=e.target.value});
+$('slnt').addEventListener('input',e=>{document.body.style.setProperty('--s',e.target.value);$('sval').textContent=e.target.value});
+$('zero').addEventListener('input',e=>document.body.style.setProperty('--z',+e.target.checked));
+const box=$('try'),size=$('size'),fit=()=>{box.style.height='auto';box.style.height=box.scrollHeight+box.offsetHeight-box.clientHeight+'px'},
+clean=v=>[...v.normalize('NFC').replace(/\t/g,' ')].filter(c=>c==='\n'||ok.has(c)).join('');
+const check=()=>{const v=box.value,n=clean(v),bad=[...new Set([...v.normalize('NFC')].filter(c=>!/[\n\t]/.test(c)&&!ok.has(c)))];
+if(n!==v){const at=clean(v.slice(0,box.selectionStart)).length;box.value=n;box.setSelectionRange(at,at)}
+$('note').textContent=bad.length?'Not drawn yet: '+bad.join(' ')+'. Available:\n'+list:'Drawn so far:\n'+list;fit()};
+box.addEventListener('input',e=>{if(e.isComposing)fit();else check()});box.addEventListener('compositionend',check);      // an accent typed in two steps is checked once it's whole
+size.addEventListener('input',()=>{box.style.fontSize=size.value+'px';$('zval').textContent=size.value});
+size.value=Math.min(88,Math.max(34,box.clientWidth*.1));size.dispatchEvent(new Event('input'));
+addEventListener('input',e=>{if(e.target!==box)fit()});addEventListener('resize',fit);document.fonts.ready.then(fit);fit();}
+</script>
+</body></html>
