@@ -20,7 +20,7 @@
 <style>
 @font-face{font-family:"EB Garamond";font-weight:400 800;src:url(/fonts/EBGaramond.woff2) format("woff2")}
 @font-face{font-family:Telltale;font-weight:300 900;src:url(/fonts/Telltale.woff2) format("woff2")}
-:root{color-scheme:light dark;--bg:light-dark(#ff5b35,#34100a);--ink:light-dark(#1a0703,#ffd9cd);--low:light-dark(#fff,#1d0805);--ghost:light-dark(#ff5b35,#e0492a)}
+:root{color-scheme:light dark;--bg:light-dark(#ff5b35,#34100a);--ink:light-dark(#1a0703,#ffd9cd);--low:light-dark(#f3f0e6,#1d0805);--ghost:light-dark(#ff5b35,#e0492a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--low);color:var(--ink);font:18px/1.5 Telltale,system-ui,sans-serif;overflow-x:clip}
@@ -32,6 +32,9 @@ h1,h2{font-family:"EB Garamond",Garamond,serif;line-height:1.1;margin:0;font-wei
 <style>
 #top{background:var(--bg);container-type:inline-size}#big{font-size:min(32cqi,396px);line-height:1;white-space:nowrap;margin-block:clamp(12px,3vw,36px)}
 #about{margin-top:12px}#home{margin-top:12px}#home a{color:inherit;text-underline-offset:2px}#dot{display:flex;gap:12px;align-items:center;min-height:44px;font-weight:700}#dot input{width:24px;height:24px;margin:0;accent-color:var(--ink)}
+/* browsers only draw a white box, so this one is drawn here */
+@media (forced-colors:none){#dot input{appearance:none;-webkit-appearance:none;display:grid;place-content:center;background:var(--low);border:2px solid var(--ink);border-radius:4px}#dot input:checked{background:var(--ink)}
+#dot input:checked::before{content:"";width:14px;height:14px;background:var(--low);clip-path:polygon(12% 48%,0 62%,38% 98%,100% 18%,86% 6%,36% 70%)}}
 .ctl{display:grid;grid-template-columns:auto minmax(0,1fr) 4ch;gap:14px;align-items:center;font-weight:700}output{font-variant-numeric:tabular-nums}
 input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;background:linear-gradient(var(--ink),var(--ink)) center/100% 4px no-repeat;margin:0}
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:var(--ink);border:0}
